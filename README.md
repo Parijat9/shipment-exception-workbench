@@ -4,6 +4,10 @@ Turns short shipment updates into tasks that someone can review and follow up on
 
 A note such as “arrival delayed by 150 minutes” needs a clear next step. This project gives the task a reason, a priority, an owner role and a response deadline.
 
+## Dispatch board
+
+A task queue with owner roles, response deadlines and review states. The screenshot shows records from the local simulation.
+
 ![Shipment tasks ready for review](docs/preview.png)
 
 [Open the sample report](https://parijat9.github.io/reports/exceptions.html)

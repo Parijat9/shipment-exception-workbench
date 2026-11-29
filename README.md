@@ -1,4 +1,4 @@
-# Shipment issue tracker
+# Shipment Issue Tracker
 
 Turns short shipment updates into tasks that someone can review and follow up on.
 

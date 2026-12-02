@@ -24,6 +24,8 @@ A task queue with owner roles, response deadlines and review states. The screens
 
 Python 3.10 or newer is enough for the default example. It runs locally without accounts or extra packages.
 
+Run these commands from the repository root, where `run.py` is located.
+
 ```bash
 python -m unittest discover -s tests -v
 python run.py

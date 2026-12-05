@@ -48,7 +48,7 @@ If a send times out, the task is set aside for checking. Sending it again withou
 
 The demo sends the same 80 updates through the process twice. It keeps 80 tasks, completes 27 simulated sends and leaves 53 tasks awaiting review. These are practice records; the demo does not send tasks to a real team.
 
-There is also a set of 19 sample notes. The simple keyword method answers 10 of them correctly. It leaves the rest for review, including four notes whose wording it misses. These cases are kept in the results so the limits are easy to see.
+There is also a set of 19 sample notes. The keyword classifier identifies the correct issue type for 10 of those notes. It leaves the rest for review, including four notes whose wording it misses. These cases are kept in the results so the limits are easy to see.
 
 ## Optional note-reading service
 

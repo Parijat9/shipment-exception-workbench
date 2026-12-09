@@ -32,7 +32,7 @@ python run.py
 python evaluate.py
 ```
 
-Open `build/index.html` in your browser. The files in `build/` also contain the task list and test results.
+Open `build/index.html` in your browser. The generated task list is in `build/tasks.json`, and the keyword evaluation results are in `build/evaluation-baseline.json`.
 
 ## How it works
 

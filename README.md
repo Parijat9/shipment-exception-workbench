@@ -8,7 +8,7 @@ A note such as “arrival delayed by 150 minutes” needs a clear next step. Thi
 
 A task queue with owner roles, response deadlines and review states. The screenshot shows records from the local simulation.
 
-![Shipment tasks ready for review](docs/preview.png)
+![Dispatch board showing shipment tasks, assigned owner roles, response deadlines and review status](docs/preview.png)
 
 [Open the sample report](https://parijat9.github.io/reports/exceptions.html)
 

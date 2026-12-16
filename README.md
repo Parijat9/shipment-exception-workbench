@@ -54,7 +54,7 @@ There is also a set of 19 sample notes. The keyword classifier identifies the co
 
 The project can also ask an OpenAI model to suggest an issue type and quote the words that support it. A person still reviews the result. This option is not required for the demo.
 
-To try it, set `OPENAI_API_KEY` and `OPENAI_MODEL` in your shell and run `python evaluate.py --live`. This uses paid API calls. Live results have not been measured; the connection code has been tested with sample responses.
+To try it, set `OPENAI_API_KEY` and `OPENAI_MODEL` in your shell and run `python evaluate.py --live`. This uses paid API calls. The live evaluation writes its results to `build/evaluation-live.json`. Live results have not been measured; the connection code has been tested with sample responses.
 
 ## Connecting other tools
 
